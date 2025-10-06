@@ -1,0 +1,61 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #063e7b;
+}
+.home-page{
+    display: flex;
+}
+.img img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin:10px 10px 30px 100px;
+
+}
+.about{
+    background-color: rgb(6, 123, 197); 
+    border-radius: 10PX;
+    border: black solid 3px;
+    margin: 0 10px;
+}
+.about h2{
+    text-align: center;
+}
+.about p{
+    padding: 0 50px 20px 50px;
+
+}
+.info, .hobbies-talent, .sport-game{
+    margin-top: 32px;
+    padding: 32px;
+    background: #0309316a;
+    border-radius: 12px;
+    display: flex;
+}
+.personal-info, .social-media, .hobbies, .talent, .sports, .mobile-game{
+    width: 50%;
+    background: #3b84c8;
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 16px;
+    margin-right: 10px;
+   
+}
+.social-media a{
+    text-decoration: none;
+    color: black;
+}
+.contact-info{
+    text-align: center;
+}
+.contact-info ul{
+    list-style: none;
+}
+.logo img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    margin: 10px 100px 100px 500px;
+}
